@@ -1,1 +1,1 @@
-Welcome to the bioutils wiki! Hello from HackerOne!
+Welcome to the bioutils wiki!
